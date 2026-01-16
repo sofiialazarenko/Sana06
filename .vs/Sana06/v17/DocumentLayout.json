@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Sana06\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CEAA9E2B-06AB-4036-91E2-43A0558EB5AF}|Task\\Task.csproj|e:\\sana06\\task\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEAA9E2B-06AB-4036-91E2-43A0558EB5AF}|Task\\Task.csproj|solutionrelative:task\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEAA9E2B-06AB-4036-91E2-43A0558EB5AF}|Task\\Task.csproj|e:\\sana06\\task\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEAA9E2B-06AB-4036-91E2-43A0558EB5AF}|Task\\Task.csproj|solutionrelative:task\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEAA9E2B-06AB-4036-91E2-43A0558EB5AF}|Task\\Task.csproj|e:\\sana06\\task\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEAA9E2B-06AB-4036-91E2-43A0558EB5AF}|Task\\Task.csproj|solutionrelative:task\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEAA9E2B-06AB-4036-91E2-43A0558EB5AF}|Task\\Task.csproj|e:\\sana06\\task\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEAA9E2B-06AB-4036-91E2-43A0558EB5AF}|Task\\Task.csproj|solutionrelative:task\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEAA9E2B-06AB-4036-91E2-43A0558EB5AF}|Task\\Task.csproj|e:\\sana06\\task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEAA9E2B-06AB-4036-91E2-43A0558EB5AF}|Task\\Task.csproj|solutionrelative:task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Triangle.cs",
+              "DocumentMoniker": "E:\\Sana06\\Task\\Triangle.cs",
+              "RelativeDocumentMoniker": "Task\\Triangle.cs",
+              "ToolTip": "E:\\Sana06\\Task\\Triangle.cs",
+              "RelativeToolTip": "Task\\Triangle.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T20:58:36.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Rectangle.cs",
+              "DocumentMoniker": "E:\\Sana06\\Task\\Rectangle.cs",
+              "RelativeDocumentMoniker": "Task\\Rectangle.cs",
+              "ToolTip": "E:\\Sana06\\Task\\Rectangle.cs",
+              "RelativeToolTip": "Task\\Rectangle.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T20:58:15.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Circle.cs",
+              "DocumentMoniker": "E:\\Sana06\\Task\\Circle.cs",
+              "RelativeDocumentMoniker": "Task\\Circle.cs",
+              "ToolTip": "E:\\Sana06\\Task\\Circle.cs",
+              "RelativeToolTip": "Task\\Circle.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T20:57:53.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Shape.cs",
+              "DocumentMoniker": "E:\\Sana06\\Task\\Shape.cs",
+              "RelativeDocumentMoniker": "Task\\Shape.cs",
+              "ToolTip": "E:\\Sana06\\Task\\Shape.cs",
+              "RelativeToolTip": "Task\\Shape.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T20:57:22.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Sana06\\Task\\Program.cs",
+              "RelativeDocumentMoniker": "Task\\Program.cs",
+              "ToolTip": "E:\\Sana06\\Task\\Program.cs",
+              "RelativeToolTip": "Task\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAuwBkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T20:56:45.028Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
